@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-11-29T22:29:26.939627293Z",
+    "updated_at": "2026-11-30T05:56:26.165503486Z",
     "provider_metrics": [
       {
         "provider": "GitLab",
@@ -10,8 +10,8 @@
       },
       {
         "provider": "GitHub",
-        "attempted": 2310,
-        "successful": 2288,
+        "attempted": 215,
+        "successful": 194,
         "failed": 21
       }
     ],
@@ -4930,7 +4930,7 @@
                 "stars": 15,
                 "is_archived": false,
                 "last_update": "2026-03-05T08:53:32Z",
-                "enriched_at": "2026-11-28T23:17:49.673207499Z"
+                "enriched_at": "2026-11-30T05:56:19.856968456Z"
               }
             },
             {
@@ -4938,10 +4938,10 @@
               "description": "A high performance lockless cache for Go. Many times faster than Ristretto and friends.",
               "url": "https://github.com/maypok86/otter",
               "repo_metadata": {
-                "stars": 2714,
+                "stars": 2715,
                 "is_archived": false,
                 "last_update": "2026-11-25T08:00:55Z",
-                "enriched_at": "2026-11-28T23:17:49.673208237Z"
+                "enriched_at": "2026-11-30T05:56:19.856969908Z"
               }
             },
             {
@@ -4952,7 +4952,7 @@
                 "stars": 238,
                 "is_archived": false,
                 "last_update": "2026-11-23T06:47:42Z",
-                "enriched_at": "2026-11-28T23:17:49.673208761Z"
+                "enriched_at": "2026-11-30T05:56:19.856970449Z"
               }
             },
             {
@@ -4960,10 +4960,10 @@
               "description": "A high performance memory-bound Go cache.",
               "url": "https://github.com/dgraph-io/ristretto",
               "repo_metadata": {
-                "stars": 7015,
+                "stars": 7016,
                 "is_archived": false,
                 "last_update": "2026-09-21T18:43:34Z",
-                "enriched_at": "2026-11-28T23:17:49.67320912Z"
+                "enriched_at": "2026-11-30T05:56:19.85697085Z"
               }
             },
             {
@@ -4971,10 +4971,10 @@
               "description": "A caching library with advanced concurrency features designed to make I/O heavy applications robust and highly performant.",
               "url": "https://github.com/viccon/sturdyc",
               "repo_metadata": {
-                "stars": 1286,
+                "stars": 1287,
                 "is_archived": false,
                 "last_update": "2026-11-19T07:40:31Z",
-                "enriched_at": "2026-11-28T23:17:49.673209402Z"
+                "enriched_at": "2026-11-30T05:56:19.85697128Z"
               }
             },
             {
@@ -4985,7 +4985,7 @@
                 "stars": 381,
                 "is_archived": false,
                 "last_update": "2026-11-04T12:51:16Z",
-                "enriched_at": "2026-11-28T23:17:49.673209784Z"
+                "enriched_at": "2026-11-30T05:56:19.856971741Z"
               }
             },
             {
@@ -4996,7 +4996,7 @@
                 "stars": 75,
                 "is_archived": false,
                 "last_update": "2024-05-05T09:33:26Z",
-                "enriched_at": "2026-11-28T23:17:49.673210106Z"
+                "enriched_at": "2026-11-30T05:56:19.856972352Z"
               }
             },
             {
@@ -5007,7 +5007,7 @@
                 "stars": 1319,
                 "is_archived": false,
                 "last_update": "2026-10-10T07:45:37Z",
-                "enriched_at": "2026-11-28T23:17:49.673210448Z"
+                "enriched_at": "2026-11-30T05:56:19.856973223Z"
               }
             },
             {
@@ -5018,7 +5018,7 @@
                 "stars": 10,
                 "is_archived": false,
                 "last_update": "2022-10-02T17:36:32Z",
-                "enriched_at": "2026-11-28T23:17:49.673210817Z"
+                "enriched_at": "2026-11-30T05:56:19.856973824Z"
               }
             }
           ]
@@ -5032,10 +5032,10 @@
               "description": "Fast key-value store in Go.",
               "url": "https://github.com/dgraph-io/badger",
               "repo_metadata": {
-                "stars": 15855,
+                "stars": 15866,
                 "is_archived": false,
                 "last_update": "2026-10-02T16:52:27Z",
-                "enriched_at": "2026-11-28T23:17:49.673213203Z"
+                "enriched_at": "2026-11-30T05:56:19.856976598Z"
               }
             },
             {
@@ -5043,10 +5043,10 @@
               "description": "An embedded key/value database for Go.",
               "url": "https://github.com/etcd-io/bbolt",
               "repo_metadata": {
-                "stars": 9884,
+                "stars": 9889,
                 "is_archived": false,
                 "last_update": "2026-11-23T20:35:06Z",
-                "enriched_at": "2026-11-28T23:17:49.673213632Z"
+                "enriched_at": "2026-11-30T05:56:19.856977009Z"
               }
             },
             {
@@ -5062,7 +5062,7 @@
                 "stars": 4872,
                 "is_archived": false,
                 "last_update": "2026-11-07T16:43:18Z",
-                "enriched_at": "2026-11-28T23:17:49.673214026Z"
+                "enriched_at": "2026-11-30T05:56:19.856977379Z"
               }
             },
             {
@@ -5073,7 +5073,7 @@
                 "stars": 836,
                 "is_archived": false,
                 "last_update": "2025-09-09T06:13:01Z",
-                "enriched_at": "2026-11-28T23:17:49.673214471Z"
+                "enriched_at": "2026-11-30T05:56:19.85697781Z"
               }
             },
             {
@@ -5081,10 +5081,10 @@
               "description": "Scalable, Geo-Replicated, Transactional Datastore.",
               "url": "https://github.com/cockroachdb/cockroach",
               "repo_metadata": {
-                "stars": 32642,
+                "stars": 32647,
                 "is_archived": false,
                 "last_update": "2026-09-23T13:47:07Z",
-                "enriched_at": "2026-11-28T23:17:49.673214881Z"
+                "enriched_at": "2026-11-30T05:56:19.856978221Z"
               }
             },
             {
@@ -5095,7 +5095,7 @@
                 "stars": 41,
                 "is_archived": false,
                 "last_update": "2026-10-20T19:39:35Z",
-                "enriched_at": "2026-11-28T23:17:49.673215472Z"
+                "enriched_at": "2026-11-30T05:56:19.856978742Z"
               }
             },
             {
@@ -5106,7 +5106,7 @@
                 "stars": 1515,
                 "is_archived": false,
                 "last_update": "2025-06-28T09:16:01Z",
-                "enriched_at": "2026-11-28T23:17:49.673217347Z"
+                "enriched_at": "2026-11-30T05:56:19.856980985Z"
               }
             },
             {
@@ -5117,7 +5117,7 @@
                 "stars": 1530,
                 "is_archived": false,
                 "last_update": "2026-11-28T00:38:19Z",
-                "enriched_at": "2026-11-28T23:17:49.673217826Z"
+                "enriched_at": "2026-11-30T05:56:19.856981576Z"
               }
             },
             {
@@ -5128,7 +5128,7 @@
                 "stars": 1499,
                 "is_archived": false,
                 "last_update": "2026-11-25T07:26:18Z",
-                "enriched_at": "2026-11-28T23:17:49.673218379Z"
+                "enriched_at": "2026-11-30T05:56:19.856981946Z"
               }
             },
             {
@@ -5136,10 +5136,10 @@
               "description": "Scalable, Distributed, Low Latency, High Throughput Graph Database.",
               "url": "https://github.com/dgraph-io/dgraph",
               "repo_metadata": {
-                "stars": 21845,
+                "stars": 21846,
                 "is_archived": false,
                 "last_update": "2026-11-20T07:36:01Z",
-                "enriched_at": "2026-11-28T23:17:49.673218864Z"
+                "enriched_at": "2026-11-30T05:56:19.856982287Z"
               }
             },
             {
@@ -5150,7 +5150,7 @@
                 "stars": 10775,
                 "is_archived": false,
                 "last_update": "2026-03-10T15:23:10Z",
-                "enriched_at": "2026-11-28T23:17:49.673219283Z"
+                "enriched_at": "2026-11-30T05:56:19.856982667Z"
               }
             },
             {
@@ -5161,7 +5161,7 @@
                 "stars": 1455,
                 "is_archived": false,
                 "last_update": "2021-11-10T01:10:07Z",
-                "enriched_at": "2026-11-28T23:17:49.673219698Z"
+                "enriched_at": "2026-11-30T05:56:19.856983018Z"
               }
             },
             {
@@ -5169,10 +5169,10 @@
               "description": "Dolt – It's Git for Data.",
               "url": "https://github.com/dolthub/dolt",
               "repo_metadata": {
-                "stars": 25014,
+                "stars": 25018,
                 "is_archived": false,
                 "last_update": "2026-11-25T21:44:19Z",
-                "enriched_at": "2026-11-28T23:17:49.673220144Z"
+                "enriched_at": "2026-11-30T05:56:19.856983338Z"
               }
             },
             {
@@ -5183,7 +5183,7 @@
                 "stars": 1035,
                 "is_archived": false,
                 "last_update": "2026-08-25T06:22:54Z",
-                "enriched_at": "2026-11-28T23:17:49.673220598Z"
+                "enriched_at": "2026-11-30T05:56:19.856983849Z"
               }
             },
             {
@@ -5191,10 +5191,10 @@
               "description": "A Golang implemented high-performance Redis server and cluster.",
               "url": "https://github.com/hdt3213/godis",
               "repo_metadata": {
-                "stars": 3829,
+                "stars": 3828,
                 "is_archived": false,
                 "last_update": "2025-09-14T08:05:29Z",
-                "enriched_at": "2026-11-28T23:17:49.673221046Z"
+                "enriched_at": "2026-11-30T05:56:19.85698417Z"
               }
             },
             {
@@ -5202,10 +5202,10 @@
               "description": "Implementation of the LevelDB key/value database in Go.",
               "url": "https://github.com/syndtr/goleveldb",
               "repo_metadata": {
-                "stars": 6316,
+                "stars": 6317,
                 "is_archived": false,
                 "last_update": "2022-07-21T03:02:15Z",
-                "enriched_at": "2026-11-28T23:17:49.673221591Z"
+                "enriched_at": "2026-11-30T05:56:19.85698452Z"
               }
             },
             {
@@ -5216,7 +5216,7 @@
                 "stars": 97,
                 "is_archived": false,
                 "last_update": "2021-02-24T23:21:05Z",
-                "enriched_at": "2026-11-28T23:17:49.673222022Z"
+                "enriched_at": "2026-11-30T05:56:19.856985021Z"
               }
             },
             {
@@ -5227,7 +5227,7 @@
                 "stars": 9053,
                 "is_archived": false,
                 "last_update": "2026-11-27T15:48:44Z",
-                "enriched_at": "2026-11-28T23:17:49.673222553Z"
+                "enriched_at": "2026-11-30T05:56:19.856985382Z"
               }
             },
             {
@@ -5235,10 +5235,10 @@
               "description": "Scalable datastore for metrics, events, and real-time analytics.",
               "url": "https://github.com/influxdb/influxdb",
               "repo_metadata": {
-                "stars": 31837,
+                "stars": 31840,
                 "is_archived": false,
                 "last_update": "2026-10-22T23:55:21Z",
-                "enriched_at": "2026-11-28T23:17:49.673223098Z"
+                "enriched_at": "2026-11-30T05:56:19.856985742Z"
               }
             },
             {
@@ -5249,7 +5249,7 @@
                 "stars": 4112,
                 "is_archived": false,
                 "last_update": "2020-05-10T13:52:10Z",
-                "enriched_at": "2026-11-28T23:17:49.673223578Z"
+                "enriched_at": "2026-11-30T05:56:19.856986113Z"
               }
             },
             {
@@ -5260,7 +5260,7 @@
                 "stars": 420,
                 "is_archived": false,
                 "last_update": "2019-12-14T09:39:32Z",
-                "enriched_at": "2026-11-28T23:17:49.673225693Z"
+                "enriched_at": "2026-11-30T05:56:19.856988266Z"
               }
             },
             {
@@ -5271,7 +5271,7 @@
                 "stars": 202,
                 "is_archived": false,
                 "last_update": "2022-10-06T14:44:51Z",
-                "enriched_at": "2026-11-28T23:17:49.673226196Z"
+                "enriched_at": "2026-11-30T05:56:19.856988687Z"
               }
             },
             {
@@ -5282,7 +5282,7 @@
                 "stars": 3063,
                 "is_archived": false,
                 "last_update": "2024-08-16T01:48:23Z",
-                "enriched_at": "2026-11-28T23:17:49.673226615Z"
+                "enriched_at": "2026-11-30T05:56:19.856989097Z"
               }
             },
             {
@@ -5293,7 +5293,7 @@
                 "stars": 2256,
                 "is_archived": false,
                 "last_update": "2026-08-27T08:46:37Z",
-                "enriched_at": "2026-11-28T23:17:49.673227455Z"
+                "enriched_at": "2026-11-30T05:56:19.856989498Z"
               }
             },
             {
@@ -5301,10 +5301,10 @@
               "description": "Lightweight columnar log analytics database with a pipe-style query language inspired by SPL.",
               "url": "https://github.com/lynxbase/lynxdb",
               "repo_metadata": {
-                "stars": 298,
+                "stars": 302,
                 "is_archived": false,
-                "last_update": "2026-11-28T19:52:08Z",
-                "enriched_at": "2026-11-28T23:17:49.673228114Z"
+                "last_update": "2026-11-29T10:45:07Z",
+                "enriched_at": "2026-11-30T05:56:19.856989898Z"
               }
             },
             {
@@ -5312,10 +5312,10 @@
               "description": "Milvus is a vector database for embedding management, analytics and search.",
               "url": "https://github.com/milvus-io/milvus",
               "repo_metadata": {
-                "stars": 46754,
+                "stars": 46757,
                 "is_archived": false,
-                "last_update": "2026-11-28T17:56:16Z",
-                "enriched_at": "2026-11-28T23:17:49.673230801Z"
+                "last_update": "2026-11-30T05:00:22Z",
+                "enriched_at": "2026-11-30T05:56:19.856990269Z"
               }
             },
             {
@@ -5326,7 +5326,7 @@
                 "stars": 1013,
                 "is_archived": false,
                 "last_update": "2024-12-17T02:07:29Z",
-                "enriched_at": "2026-11-28T23:17:49.673231677Z"
+                "enriched_at": "2026-11-30T05:56:19.8569907Z"
               }
             },
             {
@@ -5337,7 +5337,7 @@
                 "stars": 141,
                 "is_archived": false,
                 "last_update": "2026-08-07T08:44:43Z",
-                "enriched_at": "2026-11-28T23:17:49.673232677Z"
+                "enriched_at": "2026-11-30T05:56:19.856994515Z"
               }
             },
             {
@@ -5348,7 +5348,7 @@
                 "stars": 10,
                 "is_archived": false,
                 "last_update": "2026-10-29T03:39:14Z",
-                "enriched_at": "2026-11-28T23:17:49.67323359Z"
+                "enriched_at": "2026-11-30T05:56:19.856994946Z"
               }
             },
             {
@@ -5356,10 +5356,10 @@
               "description": "High performance graph + vector database (Neo4j and qDrant compatible), focused on low latency graph-rag retreival for AI systems.",
               "url": "https://github.com/orneryd/NornicDB",
               "repo_metadata": {
-                "stars": 936,
+                "stars": 938,
                 "is_archived": false,
                 "last_update": "2026-11-27T14:09:56Z",
-                "enriched_at": "2026-11-28T23:17:49.673234413Z"
+                "enriched_at": "2026-11-30T05:56:19.856995226Z"
               }
             },
             {
@@ -5367,10 +5367,10 @@
               "description": "Nutsdb is a simple, fast, embeddable, persistent key/value store written in pure Go. It supports fully serializable transactions and many data structures such as list, set, sorted set.",
               "url": "https://github.com/xujiajun/nutsdb",
               "repo_metadata": {
-                "stars": 3587,
+                "stars": 3588,
                 "is_archived": false,
-                "last_update": "2026-11-28T16:11:41Z",
-                "enriched_at": "2026-11-28T23:17:49.673235442Z"
+                "last_update": "2026-11-29T10:25:40Z",
+                "enriched_at": "2026-11-30T05:56:19.856995537Z"
               }
             },
             {
@@ -5381,7 +5381,7 @@
                 "stars": 1274,
                 "is_archived": false,
                 "last_update": "2025-03-12T13:18:10Z",
-                "enriched_at": "2026-11-28T23:17:49.673236249Z"
+                "enriched_at": "2026-11-30T05:56:19.856995947Z"
               }
             },
             {
@@ -5389,10 +5389,10 @@
               "description": "RocksDB/LevelDB inspired key-value database in Go.",
               "url": "https://github.com/cockroachdb/pebble",
               "repo_metadata": {
-                "stars": 6153,
+                "stars": 6161,
                 "is_archived": false,
                 "last_update": "2026-11-20T02:40:03Z",
-                "enriched_at": "2026-11-28T23:17:49.67323709Z"
+                "enriched_at": "2026-11-30T05:56:19.856996248Z"
               }
             },
             {
@@ -5403,7 +5403,7 @@
                 "stars": 206,
                 "is_archived": false,
                 "last_update": "2018-03-29T15:59:25Z",
-                "enriched_at": "2026-11-28T23:17:49.673238108Z"
+                "enriched_at": "2026-11-30T05:56:19.856996669Z"
               }
             },
             {
@@ -5414,7 +5414,7 @@
                 "stars": 1355,
                 "is_archived": false,
                 "last_update": "2026-04-06T23:31:53Z",
-                "enriched_at": "2026-11-28T23:17:49.67323905Z"
+                "enriched_at": "2026-11-30T05:56:19.856997119Z"
               }
             },
             {
@@ -5422,10 +5422,10 @@
               "description": "Monitoring system and time series database.",
               "url": "https://github.com/prometheus/prometheus",
               "repo_metadata": {
-                "stars": 67937,
+                "stars": 68038,
                 "is_archived": false,
                 "last_update": "2026-11-27T10:24:57Z",
-                "enriched_at": "2026-11-28T23:17:49.67323983Z"
+                "enriched_at": "2026-11-30T05:56:19.85699753Z"
               }
             },
             {
@@ -5433,10 +5433,10 @@
               "description": "Fast and simple key/value store written using Go's standard library.",
               "url": "https://github.com/recoilme/pudge",
               "repo_metadata": {
-                "stars": 369,
+                "stars": 368,
                 "is_archived": false,
                 "last_update": "2020-04-13T08:32:46Z",
-                "enriched_at": "2026-11-28T23:17:49.673240611Z"
+                "enriched_at": "2026-11-30T05:56:19.85699795Z"
               }
             },
             {
@@ -5447,7 +5447,7 @@
                 "stars": 4567,
                 "is_archived": false,
                 "last_update": "2026-02-04T15:47:25Z",
-                "enriched_at": "2026-11-28T23:17:49.6732415Z"
+                "enriched_at": "2026-11-30T05:56:19.856998391Z"
               }
             },
             {
@@ -5455,10 +5455,10 @@
               "description": "An embedded k-v database based on LSM+WAL, supports string, list, hash, set, zset.",
               "url": "https://github.com/roseduan/rosedb",
               "repo_metadata": {
-                "stars": 4886,
+                "stars": 4887,
                 "is_archived": false,
                 "last_update": "2026-11-06T07:47:22Z",
-                "enriched_at": "2026-11-28T23:17:49.673242235Z"
+                "enriched_at": "2026-11-30T05:56:19.856998832Z"
               }
             },
             {
@@ -5469,7 +5469,7 @@
                 "stars": 42,
                 "is_archived": false,
                 "last_update": "2026-11-27T08:44:47Z",
-                "enriched_at": "2026-11-28T23:17:49.673242923Z"
+                "enriched_at": "2026-11-30T05:56:19.856999252Z"
               }
             },
             {
@@ -5477,10 +5477,10 @@
               "description": "The lightweight, distributed, relational database built on SQLite.",
               "url": "https://github.com/rqlite/rqlite",
               "repo_metadata": {
-                "stars": 17981,
+                "stars": 17982,
                 "is_archived": false,
-                "last_update": "2026-11-28T23:04:35Z",
-                "enriched_at": "2026-11-28T23:17:49.673243614Z"
+                "last_update": "2026-11-30T01:02:47Z",
+                "enriched_at": "2026-11-30T05:56:19.856999743Z"
               }
             },
             {
@@ -5491,7 +5491,7 @@
                 "stars": 19,
                 "is_archived": false,
                 "last_update": "2018-02-14T19:03:10Z",
-                "enriched_at": "2026-11-28T23:17:49.673244778Z"
+                "enriched_at": "2026-11-30T05:56:19.857000234Z"
               }
             },
             {
@@ -5499,10 +5499,10 @@
               "description": "TiDB is a distributed SQL database. Inspired by the design of Google F1.",
               "url": "https://github.com/pingcap/tidb",
               "repo_metadata": {
-                "stars": 40786,
+                "stars": 40793,
                 "is_archived": false,
-                "last_update": "2026-11-27T12:21:40Z",
-                "enriched_at": "2026-11-28T23:17:49.673247949Z"
+                "last_update": "2026-11-30T03:08:12Z",
+                "enriched_at": "2026-11-30T05:56:19.857000685Z"
               }
             },
             {
@@ -5513,7 +5513,7 @@
                 "stars": 2723,
                 "is_archived": false,
                 "last_update": "2021-09-05T17:47:26Z",
-                "enriched_at": "2026-11-28T23:17:49.673248808Z"
+                "enriched_at": "2026-11-30T05:56:19.857001155Z"
               }
             },
             {
@@ -5524,7 +5524,7 @@
                 "stars": 124,
                 "is_archived": false,
                 "last_update": "2026-10-09T12:47:04Z",
-                "enriched_at": "2026-11-28T23:17:49.673249815Z"
+                "enriched_at": "2026-11-30T05:56:19.857001706Z"
               }
             },
             {
@@ -5535,7 +5535,7 @@
                 "stars": 262,
                 "is_archived": false,
                 "last_update": "2019-03-07T20:29:01Z",
-                "enriched_at": "2026-11-28T23:17:49.673250494Z"
+                "enriched_at": "2026-11-30T05:56:19.857002227Z"
               }
             },
             {
@@ -5543,10 +5543,10 @@
               "description": "fast, resource-effective and scalable open source time series database. May be used as long-term remote storage for Prometheus. Supports PromQL.",
               "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
               "repo_metadata": {
-                "stars": 18236,
+                "stars": 18246,
                 "is_archived": false,
-                "last_update": "2026-11-27T16:48:21Z",
-                "enriched_at": "2026-11-28T23:17:49.673251443Z"
+                "last_update": "2026-11-29T10:40:17Z",
+                "enriched_at": "2026-11-30T05:56:19.857002748Z"
               }
             },
             {
@@ -5557,7 +5557,7 @@
                 "stars": 57,
                 "is_archived": false,
                 "last_update": "2026-08-06T19:14:43Z",
-                "enriched_at": "2026-11-28T23:17:49.673252119Z"
+                "enriched_at": "2026-11-30T05:56:19.857003208Z"
               }
             }
           ]
@@ -5571,10 +5571,10 @@
               "description": "A Database Toolkit. A CLI designed to help companies better work with their data.",
               "url": "https://github.com/ariga/atlas",
               "repo_metadata": {
-                "stars": 8851,
+                "stars": 8855,
                 "is_archived": false,
                 "last_update": "2026-11-25T16:56:05Z",
-                "enriched_at": "2026-11-28T23:17:49.673258086Z"
+                "enriched_at": "2026-11-30T05:56:19.857009538Z"
               }
             },
             {
@@ -5585,7 +5585,7 @@
                 "stars": 49,
                 "is_archived": false,
                 "last_update": "2024-07-15T11:24:50Z",
-                "enriched_at": "2026-11-28T23:17:49.673258781Z"
+                "enriched_at": "2026-11-30T05:56:19.857010019Z"
               }
             },
             {
@@ -5593,10 +5593,10 @@
               "description": "Safe database schema change and version control for DevOps teams.",
               "url": "https://github.com/bytebase/bytebase",
               "repo_metadata": {
-                "stars": 14755,
+                "stars": 14757,
                 "is_archived": false,
-                "last_update": "2026-11-28T08:24:36Z",
-                "enriched_at": "2026-11-28T23:17:49.673259463Z"
+                "last_update": "2026-11-30T01:38:39Z",
+                "enriched_at": "2026-11-30T05:56:19.857010489Z"
               }
             },
             {
@@ -5607,7 +5607,7 @@
                 "stars": 151,
                 "is_archived": false,
                 "last_update": "2019-12-18T12:46:01Z",
-                "enriched_at": "2026-11-28T23:17:49.673260114Z"
+                "enriched_at": "2026-11-30T05:56:19.85701114Z"
               }
             },
             {
@@ -5618,7 +5618,7 @@
                 "stars": 7575,
                 "is_archived": false,
                 "last_update": "2026-11-27T14:12:03Z",
-                "enriched_at": "2026-11-28T23:17:49.673260814Z"
+                "enriched_at": "2026-11-30T05:56:19.857011611Z"
               }
             },
             {
@@ -5629,7 +5629,7 @@
                 "stars": 32,
                 "is_archived": false,
                 "last_update": "2019-12-26T21:13:17Z",
-                "enriched_at": "2026-11-28T23:17:49.673261549Z"
+                "enriched_at": "2026-11-30T05:56:19.857012112Z"
               }
             },
             {
@@ -5640,7 +5640,7 @@
                 "stars": 11,
                 "is_archived": false,
                 "last_update": "2026-11-21T09:53:08Z",
-                "enriched_at": "2026-11-28T23:17:49.673262265Z"
+                "enriched_at": "2026-11-30T05:56:19.857012593Z"
               }
             },
             {
@@ -5651,7 +5651,7 @@
                 "stars": 87,
                 "is_archived": false,
                 "last_update": "2024-10-17T18:11:31Z",
-                "enriched_at": "2026-11-28T23:17:49.673262841Z"
+                "enriched_at": "2026-11-30T05:56:19.857013053Z"
               }
             },
             {
@@ -5662,7 +5662,7 @@
                 "stars": 1074,
                 "is_archived": false,
                 "last_update": "2026-01-21T18:25:11Z",
-                "enriched_at": "2026-11-28T23:17:49.673263505Z"
+                "enriched_at": "2026-11-30T05:56:19.857013454Z"
               }
             },
             {
@@ -5673,7 +5673,7 @@
                 "stars": 14,
                 "is_archived": false,
                 "last_update": "2026-09-09T17:59:13Z",
-                "enriched_at": "2026-11-28T23:17:49.673264159Z"
+                "enriched_at": "2026-11-30T05:56:19.857014095Z"
               }
             },
             {
@@ -5681,10 +5681,10 @@
               "description": "Database migration tool. You can manage your database's evolution by creating incremental SQL or Go scripts.",
               "url": "https://github.com/pressly/goose",
               "repo_metadata": {
-                "stars": 11789,
+                "stars": 11799,
                 "is_archived": false,
                 "last_update": "2026-11-26T09:08:00Z",
-                "enriched_at": "2026-11-28T23:17:49.673264895Z"
+                "enriched_at": "2026-11-30T05:56:19.857014626Z"
               }
             },
             {
@@ -5695,7 +5695,7 @@
                 "stars": 18,
                 "is_archived": false,
                 "last_update": "2022-11-20T14:26:04Z",
-                "enriched_at": "2026-11-28T23:17:49.673265589Z"
+                "enriched_at": "2026-11-30T05:56:19.857015156Z"
               }
             },
             {
@@ -5706,7 +5706,7 @@
                 "stars": 1179,
                 "is_archived": false,
                 "last_update": "2026-09-15T22:51:05Z",
-                "enriched_at": "2026-11-28T23:17:49.673266358Z"
+                "enriched_at": "2026-11-30T05:56:19.857015657Z"
               }
             },
             {
@@ -5717,7 +5717,7 @@
                 "stars": 19,
                 "is_archived": false,
                 "last_update": "2026-09-09T01:44:14Z",
-                "enriched_at": "2026-11-28T23:17:49.673267058Z"
+                "enriched_at": "2026-11-30T05:56:19.857016178Z"
               }
             },
             {
@@ -5725,10 +5725,10 @@
               "description": "Database migrations. CLI and Golang library.",
               "url": "https://github.com/golang-migrate/migrate",
               "repo_metadata": {
-                "stars": 19105,
+                "stars": 19108,
                 "is_archived": false,
                 "last_update": "2026-11-16T07:21:28Z",
-                "enriched_at": "2026-11-28T23:17:49.673267746Z"
+                "enriched_at": "2026-11-30T05:56:19.857016699Z"
               }
             },
             {
@@ -5739,7 +5739,7 @@
                 "stars": 179,
                 "is_archived": false,
                 "last_update": "2023-10-30T14:03:16Z",
-                "enriched_at": "2026-11-28T23:17:49.673268493Z"
+                "enriched_at": "2026-11-30T05:56:19.85701725Z"
               }
             },
             {
@@ -5750,7 +5750,7 @@
                 "stars": 23,
                 "is_archived": false,
                 "last_update": "2025-04-24T09:04:05Z",
-                "enriched_at": "2026-11-28T23:17:49.673269348Z"
+                "enriched_at": "2026-11-30T05:56:19.85701777Z"
               }
             },
             {
@@ -5761,7 +5761,7 @@
                 "stars": 44,
                 "is_archived": false,
                 "last_update": "2026-11-14T23:31:27Z",
-                "enriched_at": "2026-11-28T23:17:49.673270038Z"
+                "enriched_at": "2026-11-30T05:56:19.857019343Z"
               }
             },
             {
@@ -5772,7 +5772,7 @@
                 "stars": 1382,
                 "is_archived": false,
                 "last_update": "2026-11-27T22:36:38Z",
-                "enriched_at": "2026-11-28T23:17:49.673270658Z"
+                "enriched_at": "2026-11-30T05:56:19.857019864Z"
               }
             },
             {
@@ -5785,10 +5785,10 @@
               "description": "Database migration tool. Allows embedding migrations into the application using go-bindata.",
               "url": "https://github.com/rubenv/sql-migrate",
               "repo_metadata": {
-                "stars": 3414,
+                "stars": 3415,
                 "is_archived": false,
                 "last_update": "2026-07-14T07:47:32Z",
-                "enriched_at": "2026-11-28T23:17:49.673271363Z"
+                "enriched_at": "2026-11-30T05:56:19.857020404Z"
               }
             },
             {
@@ -5799,7 +5799,7 @@
                 "stars": 125,
                 "is_archived": false,
                 "last_update": "2026-03-01T03:01:10Z",
-                "enriched_at": "2026-11-28T23:17:49.673272111Z"
+                "enriched_at": "2026-11-30T05:56:19.857020985Z"
               }
             }
           ]
@@ -5816,7 +5816,7 @@
                 "stars": 1488,
                 "is_archived": false,
                 "last_update": "2026-04-15T07:11:52Z",
-                "enriched_at": "2026-11-28T23:17:49.673272826Z"
+                "enriched_at": "2026-11-30T05:56:19.857021546Z"
               }
             },
             {
@@ -5827,7 +5827,7 @@
                 "stars": 511,
                 "is_archived": false,
                 "last_update": "2026-08-25T20:55:04Z",
-                "enriched_at": "2026-11-28T23:17:49.673273558Z"
+                "enriched_at": "2026-11-30T05:56:19.857022077Z"
               }
             },
             {
@@ -5838,7 +5838,7 @@
                 "stars": 41,
                 "is_archived": false,
                 "last_update": "2026-11-10T21:54:04Z",
-                "enriched_at": "2026-11-28T23:17:49.673274316Z"
+                "enriched_at": "2026-11-30T05:56:19.857022788Z"
               }
             },
             {
@@ -5849,7 +5849,7 @@
                 "stars": 118,
                 "is_archived": false,
                 "last_update": "2026-11-26T02:38:36Z",
-                "enriched_at": "2026-11-28T23:17:49.673275065Z"
+                "enriched_at": "2026-11-30T05:56:19.857023249Z"
               }
             },
             {
@@ -5860,7 +5860,7 @@
                 "stars": 46,
                 "is_archived": false,
                 "last_update": "2024-07-17T08:16:24Z",
-                "enriched_at": "2026-11-28T23:17:49.67327582Z"
+                "enriched_at": "2026-11-30T05:56:19.85702392Z"
               }
             },
             {
@@ -5871,7 +5871,7 @@
                 "stars": 290,
                 "is_archived": false,
                 "last_update": "2026-02-22T20:19:22Z",
-                "enriched_at": "2026-11-28T23:17:49.673276673Z"
+                "enriched_at": "2026-11-30T05:56:19.85702449Z"
               }
             },
             {
@@ -5881,8 +5881,8 @@
               "repo_metadata": {
                 "stars": 4979,
                 "is_archived": false,
-                "last_update": "2026-11-28T15:10:45Z",
-                "enriched_at": "2026-11-28T23:17:49.673277408Z"
+                "last_update": "2026-11-29T12:37:22Z",
+                "enriched_at": "2026-11-30T05:56:19.857025071Z"
               }
             },
             {
@@ -5893,7 +5893,7 @@
                 "stars": 8,
                 "is_archived": false,
                 "last_update": "2026-05-27T19:28:58Z",
-                "enriched_at": "2026-11-28T23:17:49.673278156Z"
+                "enriched_at": "2026-11-30T05:56:19.857025612Z"
               }
             },
             {
@@ -5904,7 +5904,7 @@
                 "stars": 89,
                 "is_archived": false,
                 "last_update": "2025-12-05T11:06:23Z",
-                "enriched_at": "2026-11-28T23:17:49.673278894Z"
+                "enriched_at": "2026-11-30T05:56:19.857026063Z"
               }
             },
             {
@@ -5914,8 +5914,8 @@
               "repo_metadata": {
                 "stars": 127,
                 "is_archived": false,
-                "last_update": "2026-11-28T22:01:03Z",
-                "enriched_at": "2026-11-28T23:17:49.673279698Z"
+                "last_update": "2026-11-29T14:45:32Z",
+                "enriched_at": "2026-11-30T05:56:19.857026524Z"
               }
             },
             {
@@ -5931,7 +5931,7 @@
                 "stars": 201,
                 "is_archived": false,
                 "last_update": "2021-01-04T09:04:19Z",
-                "enriched_at": "2026-11-28T23:17:49.673280458Z"
+                "enriched_at": "2026-11-30T05:56:19.857027185Z"
               }
             },
             {
@@ -5942,7 +5942,7 @@
                 "stars": 1003,
                 "is_archived": false,
                 "last_update": "2026-10-30T07:30:27Z",
-                "enriched_at": "2026-11-28T23:17:49.673281243Z"
+                "enriched_at": "2026-11-30T05:56:19.857027936Z"
               }
             },
             {
@@ -5953,7 +5953,7 @@
                 "stars": 1409,
                 "is_archived": false,
                 "last_update": "2026-11-25T12:13:12Z",
-                "enriched_at": "2026-11-28T23:17:49.673282001Z"
+                "enriched_at": "2026-11-30T05:56:19.857028517Z"
               }
             },
             {
@@ -5964,7 +5964,7 @@
                 "stars": 186,
                 "is_archived": false,
                 "last_update": "2026-11-28T09:38:31Z",
-                "enriched_at": "2026-11-28T23:17:49.673282716Z"
+                "enriched_at": "2026-11-30T05:56:19.857028977Z"
               }
             },
             {
@@ -5972,10 +5972,10 @@
               "description": "Web-based PostgreSQL database browser.",
               "url": "https://github.com/sosedoff/pgweb",
               "repo_metadata": {
-                "stars": 9565,
+                "stars": 9566,
                 "is_archived": false,
                 "last_update": "2026-07-03T15:46:49Z",
-                "enriched_at": "2026-11-28T23:17:49.673283521Z"
+                "enriched_at": "2026-11-30T05:56:19.857029618Z"
               }
             },
             {
@@ -5986,7 +5986,7 @@
                 "stars": 76,
                 "is_archived": false,
                 "last_update": "2026-10-21T03:27:39Z",
-                "enriched_at": "2026-11-28T23:17:49.673284306Z"
+                "enriched_at": "2026-11-30T05:56:19.857030219Z"
               }
             },
             {
@@ -5997,7 +5997,7 @@
                 "stars": 36,
                 "is_archived": false,
                 "last_update": "2017-12-19T17:35:41Z",
-                "enriched_at": "2026-11-28T23:17:49.673285229Z"
+                "enriched_at": "2026-11-30T05:56:19.8570308Z"
               }
             },
             {
@@ -6005,10 +6005,10 @@
               "description": "Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new.",
               "url": "https://github.com/prest/prest",
               "repo_metadata": {
-                "stars": 4641,
+                "stars": 4640,
                 "is_archived": false,
                 "last_update": "2026-11-27T02:18:42Z",
-                "enriched_at": "2026-11-29T05:23:09.577237619Z"
+                "enriched_at": "2026-11-30T05:56:25.940238013Z"
               }
             },
             {
@@ -6019,7 +6019,7 @@
                 "stars": 634,
                 "is_archived": false,
                 "last_update": "2026-04-19T11:44:37Z",
-                "enriched_at": "2026-11-29T05:23:09.577238971Z"
+                "enriched_at": "2026-11-30T05:56:25.940239536Z"
               }
             },
             {
@@ -6030,7 +6030,7 @@
                 "stars": 21,
                 "is_archived": false,
                 "last_update": "2017-11-08T09:10:06Z",
-                "enriched_at": "2026-11-29T05:23:09.577239622Z"
+                "enriched_at": "2026-11-30T05:56:25.940240026Z"
               }
             },
             {
@@ -6041,7 +6041,7 @@
                 "stars": 21438,
                 "is_archived": false,
                 "last_update": "2026-11-28T01:02:19Z",
-                "enriched_at": "2026-11-29T05:23:09.577240102Z"
+                "enriched_at": "2026-11-30T05:56:25.940240958Z"
               }
             },
             {
@@ -6052,7 +6052,7 @@
                 "stars": 316,
                 "is_archived": false,
                 "last_update": "2025-03-07T08:25:45Z",
-                "enriched_at": "2026-11-29T05:23:09.577240603Z"
+                "enriched_at": "2026-11-30T05:56:25.940241479Z"
               }
             }
           ]
@@ -6070,7 +6070,7 @@
                 "stars": 196,
                 "is_archived": false,
                 "last_update": "2025-02-11T14:21:29Z",
-                "enriched_at": "2026-11-29T05:23:09.577241144Z"
+                "enriched_at": "2026-11-30T05:56:25.940241759Z"
               }
             },
             {
@@ -6081,7 +6081,7 @@
                 "stars": 185,
                 "is_archived": false,
                 "last_update": "2024-04-21T18:58:49Z",
-                "enriched_at": "2026-11-29T05:23:09.577241675Z"
+                "enriched_at": "2026-11-30T05:56:25.94024239Z"
               }
             },
             {
@@ -6092,7 +6092,7 @@
                 "stars": 98,
                 "is_archived": false,
                 "last_update": "2024-04-24T07:03:15Z",
-                "enriched_at": "2026-11-29T05:23:09.577242225Z"
+                "enriched_at": "2026-11-30T05:56:25.940242761Z"
               }
             },
             {
@@ -6103,7 +6103,7 @@
                 "stars": 417,
                 "is_archived": false,
                 "last_update": "2021-02-22T23:21:15Z",
-                "enriched_at": "2026-11-29T05:23:09.577242826Z"
+                "enriched_at": "2026-11-30T05:56:25.940243151Z"
               }
             },
             {
@@ -6114,7 +6114,7 @@
                 "stars": 739,
                 "is_archived": false,
                 "last_update": "2023-11-23T13:15:59Z",
-                "enriched_at": "2026-11-29T05:23:09.57724503Z"
+                "enriched_at": "2026-11-30T05:56:25.940243552Z"
               }
             },
             {
@@ -6125,7 +6125,7 @@
                 "stars": 1627,
                 "is_archived": true,
                 "last_update": "2025-03-12T03:30:45Z",
-                "enriched_at": "2026-11-29T05:23:09.57724558Z"
+                "enriched_at": "2026-11-30T05:56:25.940244032Z"
               }
             },
             {
@@ -6136,7 +6136,7 @@
                 "stars": 60,
                 "is_archived": false,
                 "last_update": "2019-01-30T05:56:49Z",
-                "enriched_at": "2026-11-29T05:23:09.577246171Z"
+                "enriched_at": "2026-11-30T05:56:25.940244573Z"
               }
             },
             {
@@ -6144,10 +6144,10 @@
               "description": "Idiomatic SQL builder and query library.",
               "url": "https://github.com/doug-martin/goqu",
               "repo_metadata": {
-                "stars": 2676,
+                "stars": 2675,
                 "is_archived": false,
                 "last_update": "2026-11-19T01:51:27Z",
-                "enriched_at": "2026-11-29T05:23:09.577246812Z"
+                "enriched_at": "2026-11-30T05:56:25.940244874Z"
               }
             },
             {
@@ -6158,7 +6158,7 @@
                 "stars": 37,
                 "is_archived": false,
                 "last_update": "2022-04-12T15:59:28Z",
-                "enriched_at": "2026-11-29T05:23:09.577247443Z"
+                "enriched_at": "2026-11-30T05:56:25.940245174Z"
               }
             },
             {
@@ -6169,7 +6169,7 @@
                 "stars": 23,
                 "is_archived": false,
                 "last_update": "2023-12-23T06:20:08Z",
-                "enriched_at": "2026-11-29T05:23:09.577248024Z"
+                "enriched_at": "2026-11-30T05:56:25.940245585Z"
               }
             },
             {
@@ -6180,7 +6180,7 @@
                 "stars": 129,
                 "is_archived": false,
                 "last_update": "2024-04-14T16:58:21Z",
-                "enriched_at": "2026-11-29T05:23:09.577252711Z"
+                "enriched_at": "2026-11-30T05:56:25.940245945Z"
               }
             },
             {
@@ -6191,7 +6191,7 @@
                 "stars": 3839,
                 "is_archived": false,
                 "last_update": "2026-11-07T11:52:09Z",
-                "enriched_at": "2026-11-29T05:23:09.577253131Z"
+                "enriched_at": "2026-11-30T05:56:25.940246266Z"
               }
             },
             {
@@ -6202,7 +6202,7 @@
                 "stars": 14,
                 "is_archived": false,
                 "last_update": "2025-10-21T13:52:06Z",
-                "enriched_at": "2026-11-29T05:23:09.577253662Z"
+                "enriched_at": "2026-11-30T05:56:25.940246606Z"
               }
             },
             {
@@ -6213,7 +6213,7 @@
                 "stars": 15,
                 "is_archived": false,
                 "last_update": "2023-01-30T09:42:23Z",
-                "enriched_at": "2026-11-29T05:23:09.577254433Z"
+                "enriched_at": "2026-11-30T05:56:25.940264714Z"
               }
             },
             {
@@ -6224,7 +6224,7 @@
                 "stars": 674,
                 "is_archived": false,
                 "last_update": "2026-10-27T13:33:41Z",
-                "enriched_at": "2026-11-29T05:23:09.577254854Z"
+                "enriched_at": "2026-11-30T05:56:25.940265024Z"
               }
             },
             {
@@ -6235,7 +6235,7 @@
                 "stars": 9,
                 "is_archived": false,
                 "last_update": "2025-12-18T23:31:44Z",
-                "enriched_at": "2026-11-29T05:23:09.577255275Z"
+                "enriched_at": "2026-11-30T05:56:25.940265565Z"
               }
             },
             {
@@ -6246,7 +6246,7 @@
                 "stars": 35,
                 "is_archived": false,
                 "last_update": "2024-02-20T18:43:50Z",
-                "enriched_at": "2026-11-29T05:23:09.577255745Z"
+                "enriched_at": "2026-11-30T05:56:25.940265875Z"
               }
             },
             {
@@ -6257,7 +6257,7 @@
                 "stars": 28,
                 "is_archived": false,
                 "last_update": "2026-11-11T12:05:33Z",
-                "enriched_at": "2026-11-29T05:23:09.577256086Z"
+                "enriched_at": "2026-11-30T05:56:25.940266106Z"
               }
             },
             {
@@ -6268,7 +6268,7 @@
                 "stars": 7,
                 "is_archived": false,
                 "last_update": "2022-05-11T07:33:32Z",
-                "enriched_at": "2026-11-29T05:23:09.577256547Z"
+                "enriched_at": "2026-11-30T05:56:25.940266456Z"
               }
             },
             {
@@ -6279,7 +6279,7 @@
                 "stars": 200,
                 "is_archived": false,
                 "last_update": "2023-01-15T12:08:27Z",
-                "enriched_at": "2026-11-29T05:23:09.577257007Z"
+                "enriched_at": "2026-11-30T05:56:25.940266757Z"
               }
             },
             {
@@ -6287,10 +6287,10 @@
               "description": "Generate type-safe code from SQL.",
               "url": "https://github.com/kyleconroy/sqlc",
               "repo_metadata": {
-                "stars": 18522,
+                "stars": 18530,
                 "is_archived": false,
                 "last_update": "2026-10-23T03:02:06Z",
-                "enriched_at": "2026-11-29T05:23:09.577257638Z"
+                "enriched_at": "2026-11-30T05:56:25.940266987Z"
               }
             },
             {
@@ -6301,7 +6301,7 @@
                 "stars": 189,
                 "is_archived": false,
                 "last_update": "2025-02-24T19:42:59Z",
-                "enriched_at": "2026-11-29T05:23:09.577258119Z"
+                "enriched_at": "2026-11-30T05:56:25.940267297Z"
               }
             },
             {
@@ -6312,7 +6312,7 @@
                 "stars": 15,
                 "is_archived": false,
                 "last_update": "2026-06-19T06:35:17Z",
-                "enriched_at": "2026-11-29T05:23:09.57725868Z"
+                "enriched_at": "2026-11-30T05:56:25.940267778Z"
               }
             },
             {
@@ -6323,7 +6323,7 @@
                 "stars": 456,
                 "is_archived": false,
                 "last_update": "2026-04-01T03:25:18Z",
-                "enriched_at": "2026-11-29T05:23:09.577259251Z"
+                "enriched_at": "2026-11-30T05:56:25.940268119Z"
               }
             },
             {
@@ -6334,7 +6334,7 @@
                 "stars": 285,
                 "is_archived": false,
                 "last_update": "2021-07-27T21:07:41Z",
-                "enriched_at": "2026-11-29T05:23:09.577261294Z"
+                "enriched_at": "2026-11-30T05:56:25.940268459Z"
               }
             },
             {
@@ -6356,7 +6356,7 @@
                 "stars": 7987,
                 "is_archived": false,
                 "last_update": "2024-02-27T16:32:15Z",
-                "enriched_at": "2026-11-29T05:23:09.577261784Z"
+                "enriched_at": "2026-11-30T05:56:25.9402688Z"
               }
             },
             {
@@ -6367,7 +6367,7 @@
                 "stars": 3898,
                 "is_archived": false,
                 "last_update": "2026-09-08T01:42:37Z",
-                "enriched_at": "2026-11-29T05:23:09.577262245Z"
+                "enriched_at": "2026-11-30T05:56:25.94026913Z"
               }
             }
           ]
@@ -6387,10 +6387,10 @@
               "description": "Graph database with support for multiple backends.",
               "url": "https://github.com/google/cayley",
               "repo_metadata": {
-                "stars": 15068,
+                "stars": 15067,
                 "is_archived": false,
                 "last_update": "2024-07-06T18:10:42Z",
-                "enriched_at": "2026-11-29T05:23:09.577262746Z"
+                "enriched_at": "2026-11-30T05:56:25.940269531Z"
               }
             },
             {
@@ -6401,7 +6401,7 @@
                 "stars": 38,
                 "is_archived": false,
                 "last_update": "2025-12-31T16:55:10Z",
-                "enriched_at": "2026-11-29T05:23:09.577263236Z"
+                "enriched_at": "2026-11-30T05:56:25.940269881Z"
               }
             },
             {
@@ -6412,7 +6412,7 @@
                 "stars": 24,
                 "is_archived": false,
                 "last_update": "2026-11-19T18:19:24Z",
-                "enriched_at": "2026-11-29T05:23:09.577263767Z"
+                "enriched_at": "2026-11-30T05:56:25.940270222Z"
               }
             },
             {
@@ -6423,7 +6423,7 @@
                 "stars": 426,
                 "is_archived": false,
                 "last_update": "2026-09-26T20:19:05Z",
-                "enriched_at": "2026-11-29T05:23:09.577264418Z"
+                "enriched_at": "2026-11-30T05:56:25.940270753Z"
               }
             },
             {
@@ -6434,7 +6434,7 @@
                 "stars": 829,
                 "is_archived": false,
                 "last_update": "2025-06-29T17:30:28Z",
-                "enriched_at": "2026-11-29T05:23:09.577276586Z"
+                "enriched_at": "2026-11-30T05:56:25.940271023Z"
               }
             },
             {
@@ -6445,7 +6445,7 @@
                 "stars": 7,
                 "is_archived": false,
                 "last_update": "2026-05-25T19:51:26Z",
-                "enriched_at": "2026-11-29T05:23:09.577277518Z"
+                "enriched_at": "2026-11-30T05:56:25.940271444Z"
               }
             }
           ]
@@ -6462,7 +6462,7 @@
                 "stars": 126,
                 "is_archived": false,
                 "last_update": "2026-10-25T22:18:55Z",
-                "enriched_at": "2026-11-29T05:23:09.577278369Z"
+                "enriched_at": "2026-11-30T05:56:25.940271824Z"
               }
             },
             {
@@ -6473,7 +6473,7 @@
                 "stars": 21,
                 "is_archived": false,
                 "last_update": "2024-03-17T20:05:38Z",
-                "enriched_at": "2026-11-29T05:23:09.577279671Z"
+                "enriched_at": "2026-11-30T05:56:25.940272235Z"
               }
             },
             {
@@ -6484,7 +6484,7 @@
                 "stars": 269,
                 "is_archived": false,
                 "last_update": "2026-11-28T07:44:21Z",
-                "enriched_at": "2026-11-29T05:23:09.577280542Z"
+                "enriched_at": "2026-11-30T05:56:25.940272605Z"
               }
             },
             {
@@ -6495,7 +6495,7 @@
                 "stars": 154,
                 "is_archived": false,
                 "last_update": "2026-07-10T06:43:24Z",
-                "enriched_at": "2026-11-29T05:23:09.577281383Z"
+                "enriched_at": "2026-11-30T05:56:25.940273437Z"
               }
             },
             {
@@ -6506,7 +6506,7 @@
                 "stars": 1880,
                 "is_archived": false,
                 "last_update": "2023-04-30T11:26:54Z",
-                "enriched_at": "2026-11-29T05:23:09.577282625Z"
+                "enriched_at": "2026-11-30T05:56:25.940273847Z"
               }
             },
             {
@@ -6517,7 +6517,7 @@
                 "stars": 633,
                 "is_archived": false,
                 "last_update": "2026-07-08T17:31:20Z",
-                "enriched_at": "2026-11-29T05:23:09.577283496Z"
+                "enriched_at": "2026-11-30T05:56:25.940274228Z"
               }
             },
             {
@@ -6528,7 +6528,7 @@
                 "stars": 188,
                 "is_archived": false,
                 "last_update": "2026-10-20T01:57:27Z",
-                "enriched_at": "2026-11-29T05:23:09.577284378Z"
+                "enriched_at": "2026-11-30T05:56:25.940274618Z"
               }
             },
             {
@@ -6539,7 +6539,7 @@
                 "stars": 15297,
                 "is_archived": false,
                 "last_update": "2026-11-27T12:54:46Z",
-                "enriched_at": "2026-11-29T05:23:09.577285179Z"
+                "enriched_at": "2026-11-30T05:56:25.940274999Z"
               }
             },
             {
@@ -6550,7 +6550,7 @@
                 "stars": 9283,
                 "is_archived": false,
                 "last_update": "2026-11-17T13:47:45Z",
-                "enriched_at": "2026-11-29T05:23:09.57728598Z"
+                "enriched_at": "2026-11-30T05:56:25.94027543Z"
               }
             },
             {
@@ -6558,10 +6558,10 @@
               "description": "This Go module is compatible with the database/sql driver. It allows embedding SQLite into your application, provides direct access to its C API, supports SQLite VFS, and also includes a GORM driver.",
               "url": "https://github.com/ncruces/go-sqlite3",
               "repo_metadata": {
-                "stars": 1149,
+                "stars": 1150,
                 "is_archived": false,
                 "last_update": "2026-11-26T17:02:22Z",
-                "enriched_at": "2026-11-29T05:23:09.577286561Z"
+                "enriched_at": "2026-11-30T05:56:25.94027585Z"
               }
             },
             {
@@ -6572,7 +6572,7 @@
                 "stars": 600,
                 "is_archived": false,
                 "last_update": "2026-11-28T10:39:12Z",
-                "enriched_at": "2026-11-29T05:23:09.577287212Z"
+                "enriched_at": "2026-11-30T05:56:25.940276231Z"
               }
             },
             {
@@ -6583,7 +6583,7 @@
                 "stars": 114,
                 "is_archived": false,
                 "last_update": "2020-08-26T11:59:34Z",
-                "enriched_at": "2026-11-29T05:23:09.577287903Z"
+                "enriched_at": "2026-11-30T05:56:25.940276642Z"
               }
             },
             {
@@ -6594,7 +6594,7 @@
                 "stars": 360,
                 "is_archived": false,
                 "last_update": "2026-10-29T18:50:03Z",
-                "enriched_at": "2026-11-29T05:23:09.577288514Z"
+                "enriched_at": "2026-11-30T05:56:25.940277052Z"
               }
             },
             {
@@ -6602,10 +6602,10 @@
               "description": "PostgreSQL driver supporting features beyond those exposed by database/sql.",
               "url": "https://github.com/jackc/pgx",
               "repo_metadata": {
-                "stars": 14486,
+                "stars": 14491,
                 "is_archived": false,
                 "last_update": "2026-11-28T18:29:46Z",
-                "enriched_at": "2026-11-29T05:23:09.577289135Z"
+                "enriched_at": "2026-11-30T05:56:25.940277503Z"
               }
             },
             {
@@ -6616,7 +6616,7 @@
                 "stars": 17,
                 "is_archived": true,
                 "last_update": "2025-11-14T19:58:06Z",
-                "enriched_at": "2026-11-29T05:23:09.577289736Z"
+                "enriched_at": "2026-11-30T05:56:25.940277943Z"
               }
             },
             {
@@ -6624,10 +6624,10 @@
               "description": "Pure Go Postgres driver for database/sql.",
               "url": "https://github.com/lib/pq",
               "repo_metadata": {
-                "stars": 9978,
+                "stars": 9979,
                 "is_archived": false,
                 "last_update": "2026-11-16T02:35:12Z",
-                "enriched_at": "2026-11-29T05:23:09.577290326Z"
+                "enriched_at": "2026-11-30T05:56:25.940278394Z"
               }
             },
             {
@@ -6635,10 +6635,10 @@
               "description": "SQLite with pure Go.",
               "url": "https://github.com/cvilsmeier/sqinn-go",
               "repo_metadata": {
-                "stars": 548,
+                "stars": 549,
                 "is_archived": false,
                 "last_update": "2026-11-09T14:44:11Z",
-                "enriched_at": "2026-11-29T05:23:09.577290907Z"
+                "enriched_at": "2026-11-30T05:56:25.940278835Z"
               }
             },
             {
@@ -6649,7 +6649,7 @@
                 "stars": 664,
                 "is_archived": false,
                 "last_update": "2022-04-01T03:42:13Z",
-                "enriched_at": "2026-11-29T05:23:09.577291588Z"
+                "enriched_at": "2026-11-30T05:56:25.940279396Z"
               }
             },
             {
@@ -6665,7 +6665,7 @@
                 "stars": 319,
                 "is_archived": false,
                 "last_update": "2026-11-05T14:38:49Z",
-                "enriched_at": "2026-11-29T05:23:09.577292219Z"
+                "enriched_at": "2026-11-30T05:56:25.940279836Z"
               }
             },
             {
@@ -6676,7 +6676,7 @@
                 "stars": 184,
                 "is_archived": false,
                 "last_update": "2026-11-26T16:30:38Z",
-                "enriched_at": "2026-11-29T05:23:09.577297227Z"
+                "enriched_at": "2026-11-30T05:56:25.940280267Z"
               }
             }
           ]
@@ -6693,7 +6693,7 @@
                 "stars": 459,
                 "is_archived": false,
                 "last_update": "2026-10-22T21:47:34Z",
-                "enriched_at": "2026-11-29T05:23:09.577297888Z"
+                "enriched_at": "2026-11-30T05:56:25.940280728Z"
               }
             },
             {
@@ -6704,7 +6704,7 @@
                 "stars": 72,
                 "is_archived": false,
                 "last_update": "2021-03-10T17:27:12Z",
-                "enriched_at": "2026-11-29T05:23:09.577298529Z"
+                "enriched_at": "2026-11-30T05:56:25.940281048Z"
               }
             },
             {
@@ -6715,7 +6715,7 @@
                 "stars": 11,
                 "is_archived": false,
                 "last_update": "2024-09-20T19:59:08Z",
-                "enriched_at": "2026-11-29T05:23:09.577299149Z"
+                "enriched_at": "2026-11-30T05:56:25.940281469Z"
               }
             },
             {
@@ -6726,7 +6726,7 @@
                 "stars": 36,
                 "is_archived": false,
                 "last_update": "2016-12-15T17:18:54Z",
-                "enriched_at": "2026-11-29T05:23:09.57729975Z"
+                "enriched_at": "2026-11-30T05:56:25.940281909Z"
               }
             },
             {
@@ -6737,7 +6737,7 @@
                 "stars": 321,
                 "is_archived": false,
                 "last_update": "2022-02-09T22:20:54Z",
-                "enriched_at": "2026-11-29T05:23:09.577300632Z"
+                "enriched_at": "2026-11-30T05:56:25.94028252Z"
               }
             },
             {
@@ -6748,7 +6748,7 @@
                 "stars": 222,
                 "is_archived": false,
                 "last_update": "2026-09-07T08:24:24Z",
-                "enriched_at": "2026-11-29T05:23:09.577301273Z"
+                "enriched_at": "2026-11-30T05:56:25.940282971Z"
               }
             },
             {
@@ -6759,7 +6759,7 @@
                 "stars": 58,
                 "is_archived": true,
                 "last_update": "2022-09-27T21:00:01Z",
-                "enriched_at": "2026-11-29T05:23:09.577302034Z"
+                "enriched_at": "2026-11-30T05:56:25.940283462Z"
               }
             },
             {
@@ -6770,7 +6770,7 @@
                 "stars": 339,
                 "is_archived": false,
                 "last_update": "2023-03-31T06:02:35Z",
-                "enriched_at": "2026-11-29T05:23:09.577302595Z"
+                "enriched_at": "2026-11-30T05:56:25.940283922Z"
               }
             },
             {
@@ -6781,7 +6781,7 @@
                 "stars": 376,
                 "is_archived": false,
                 "last_update": "2026-11-26T16:55:24Z",
-                "enriched_at": "2026-11-29T05:23:09.577303256Z"
+                "enriched_at": "2026-11-30T05:56:25.940284473Z"
               }
             },
             {
@@ -6792,7 +6792,7 @@
                 "stars": 22,
                 "is_archived": false,
                 "last_update": "2024-05-12T05:59:15Z",
-                "enriched_at": "2026-11-29T05:23:09.577303926Z"
+                "enriched_at": "2026-11-30T05:56:25.940284954Z"
               }
             },
             {
@@ -6808,7 +6808,7 @@
                 "stars": 111,
                 "is_archived": false,
                 "last_update": "2020-05-12T07:06:27Z",
-                "enriched_at": "2026-11-29T05:23:09.577304587Z"
+                "enriched_at": "2026-11-30T05:56:25.940285425Z"
               }
             },
             {
@@ -6819,7 +6819,7 @@
                 "stars": 12,
                 "is_archived": false,
                 "last_update": "2019-02-08T07:04:21Z",
-                "enriched_at": "2026-11-29T05:23:09.577305379Z"
+                "enriched_at": "2026-11-30T05:56:25.940286006Z"
               }
             },
             {
@@ -6830,7 +6830,7 @@
                 "stars": 1886,
                 "is_archived": false,
                 "last_update": "2026-04-22T23:19:31Z",
-                "enriched_at": "2026-11-29T05:23:09.57730606Z"
+                "enriched_at": "2026-11-30T05:56:25.940286476Z"
               }
             },
             {
@@ -6841,7 +6841,7 @@
                 "stars": 23,
                 "is_archived": false,
                 "last_update": "2025-12-04T10:00:12Z",
-                "enriched_at": "2026-11-29T05:23:09.577306801Z"
+                "enriched_at": "2026-11-30T05:56:25.940287037Z"
               }
             },
             {
@@ -6852,7 +6852,7 @@
                 "stars": 1645,
                 "is_archived": false,
                 "last_update": "2025-10-24T06:36:10Z",
-                "enriched_at": "2026-11-29T05:23:09.577307382Z"
+                "enriched_at": "2026-11-30T05:56:25.940287548Z"
               }
             },
             {
@@ -6863,7 +6863,7 @@
                 "stars": 30,
                 "is_archived": false,
                 "last_update": "2018-12-27T23:06:51Z",
-                "enriched_at": "2026-11-29T05:23:09.577307952Z"
+                "enriched_at": "2026-11-30T05:56:25.940288199Z"
               }
             },
             {
@@ -6874,7 +6874,7 @@
                 "stars": 346,
                 "is_archived": false,
                 "last_update": "2026-09-22T12:51:30Z",
-                "enriched_at": "2026-11-29T05:23:09.577308533Z"
+                "enriched_at": "2026-11-30T05:56:25.94028869Z"
               }
             },
             {
@@ -6885,7 +6885,7 @@
                 "stars": 763,
                 "is_archived": false,
                 "last_update": "2026-08-03T17:29:13Z",
-                "enriched_at": "2026-11-29T05:23:09.577309104Z"
+                "enriched_at": "2026-11-30T05:56:25.940289321Z"
               }
             },
             {
@@ -6896,7 +6896,7 @@
                 "stars": 1957,
                 "is_archived": false,
                 "last_update": "2018-10-15T13:59:52Z",
-                "enriched_at": "2026-11-29T05:23:09.577309785Z"
+                "enriched_at": "2026-11-30T05:56:25.940289821Z"
               }
             },
             {
@@ -6907,7 +6907,7 @@
                 "stars": 8549,
                 "is_archived": false,
                 "last_update": "2026-11-25T19:16:04Z",
-                "enriched_at": "2026-11-29T05:23:09.577310396Z"
+                "enriched_at": "2026-11-30T05:56:25.940290312Z"
               }
             },
             {
@@ -6918,7 +6918,7 @@
                 "stars": 29,
                 "is_archived": false,
                 "last_update": "2015-04-02T17:38:47Z",
-                "enriched_at": "2026-11-29T05:23:09.577311117Z"
+                "enriched_at": "2026-11-30T05:56:25.940290823Z"
               }
             },
             {
@@ -6929,7 +6929,7 @@
                 "stars": 387,
                 "is_archived": false,
                 "last_update": "2020-02-16T09:27:51Z",
-                "enriched_at": "2026-11-29T05:23:09.577311718Z"
+                "enriched_at": "2026-11-30T05:56:25.940291324Z"
               }
             },
             {
@@ -6940,7 +6940,7 @@
                 "stars": 1354,
                 "is_archived": false,
                 "last_update": "2025-07-05T05:44:28Z",
-                "enriched_at": "2026-11-29T05:23:09.577312319Z"
+                "enriched_at": "2026-11-30T05:56:25.940291945Z"
               }
             },
             {
@@ -6951,7 +6951,7 @@
                 "stars": 444,
                 "is_archived": false,
                 "last_update": "2023-01-20T16:34:03Z",
-                "enriched_at": "2026-11-29T05:23:09.57731303Z"
+                "enriched_at": "2026-11-30T05:56:25.940292445Z"
               }
             },
             {
@@ -6962,7 +6962,7 @@
                 "stars": 9845,
                 "is_archived": false,
                 "last_update": "2025-11-02T15:23:35Z",
-                "enriched_at": "2026-11-29T05:23:09.577313781Z"
+                "enriched_at": "2026-11-30T05:56:25.940292946Z"
               }
             },
             {
@@ -6970,10 +6970,10 @@
               "description": "Redis client for Golang.",
               "url": "https://github.com/redis/go-redis",
               "repo_metadata": {
-                "stars": 22291,
+                "stars": 22293,
                 "is_archived": false,
                 "last_update": "2026-11-28T20:34:21Z",
-                "enriched_at": "2026-11-29T05:23:09.577314402Z"
+                "enriched_at": "2026-11-30T05:56:25.940293457Z"
               }
             },
             {
@@ -6981,10 +6981,10 @@
               "description": "Fast Redis RESP3 client with auto pipelining and server-assisted client side caching.",
               "url": "http://github.com/rueian/rueidis",
               "repo_metadata": {
-                "stars": 2994,
+                "stars": 2995,
                 "is_archived": false,
                 "last_update": "2026-11-16T17:04:49Z",
-                "enriched_at": "2026-11-29T05:23:09.577315053Z"
+                "enriched_at": "2026-11-30T05:56:25.940293978Z"
               }
             },
             {
@@ -6995,7 +6995,7 @@
                 "stars": 19,
                 "is_archived": false,
                 "last_update": "2019-06-08T14:36:38Z",
-                "enriched_at": "2026-11-29T05:23:09.577315684Z"
+                "enriched_at": "2026-11-30T05:56:25.940294498Z"
               }
             }
           ]
@@ -7009,10 +7009,10 @@
               "description": "ClickHouse SQL client for Go with a database/sql compatibility.",
               "url": "https://github.com/ClickHouse/clickhouse-go/",
               "repo_metadata": {
-                "stars": 3359,
+                "stars": 3360,
                 "is_archived": false,
                 "last_update": "2026-11-27T19:59:28Z",
-                "enriched_at": "2026-11-29T05:23:09.577316355Z"
+                "enriched_at": "2026-11-30T05:56:25.940295039Z"
               }
             },
             {
@@ -7023,7 +7023,7 @@
                 "stars": 35,
                 "is_archived": false,
                 "last_update": "2026-02-12T12:57:45Z",
-                "enriched_at": "2026-11-29T05:23:09.577317066Z"
+                "enriched_at": "2026-11-30T05:56:25.94029557Z"
               }
             },
             {
@@ -7034,7 +7034,7 @@
                 "stars": 7435,
                 "is_archived": false,
                 "last_update": "2024-08-08T07:48:36Z",
-                "enriched_at": "2026-11-29T05:23:09.577319009Z"
+                "enriched_at": "2026-11-30T05:56:25.940296301Z"
               }
             },
             {
@@ -7045,7 +7045,7 @@
                 "stars": 1187,
                 "is_archived": false,
                 "last_update": "2023-08-06T11:05:11Z",
-                "enriched_at": "2026-11-29T05:23:09.57731968Z"
+                "enriched_at": "2026-11-30T05:56:25.940296902Z"
               }
             },
             {
@@ -7056,7 +7056,7 @@
                 "stars": 938,
                 "is_archived": false,
                 "last_update": "2017-01-23T22:00:20Z",
-                "enriched_at": "2026-11-29T05:23:09.577320361Z"
+                "enriched_at": "2026-11-30T05:56:25.940297443Z"
               }
             },
             {
@@ -7067,7 +7067,7 @@
                 "stars": 6068,
                 "is_archived": false,
                 "last_update": "2026-10-05T10:02:11Z",
-                "enriched_at": "2026-11-29T05:23:09.577321092Z"
+                "enriched_at": "2026-11-30T05:56:25.940297984Z"
               }
             },
             {
@@ -7078,7 +7078,7 @@
                 "stars": 30,
                 "is_archived": false,
                 "last_update": "2017-03-02T23:59:55Z",
-                "enriched_at": "2026-11-29T05:23:09.577321783Z"
+                "enriched_at": "2026-11-30T05:56:25.940298524Z"
               }
             },
             {
@@ -7091,10 +7091,10 @@
               "description": "Fast trigram based code search.",
               "url": "https://github.com/sourcegraph/zoekt",
               "repo_metadata": {
-                "stars": 2100,
+                "stars": 2101,
                 "is_archived": false,
                 "last_update": "2026-11-27T09:47:10Z",
-                "enriched_at": "2026-11-29T05:23:09.577323165Z"
+                "enriched_at": "2026-11-30T05:56:25.940300247Z"
               }
             }
           ]
@@ -7114,7 +7114,7 @@
             "stars": 19,
             "is_archived": false,
             "last_update": "2026-11-09T06:23:31Z",
-            "enriched_at": "2026-11-29T05:23:10.199002337Z"
+            "enriched_at": "2026-11-30T05:56:25.940300818Z"
           }
         },
         {
@@ -7124,8 +7124,8 @@
           "repo_metadata": {
             "stars": 5227,
             "is_archived": false,
-            "last_update": "2026-11-28T13:01:20Z",
-            "enriched_at": "2026-11-29T05:23:10.19900405Z"
+            "last_update": "2026-11-29T11:03:24Z",
+            "enriched_at": "2026-11-30T05:56:25.940301399Z"
           }
         },
         {
@@ -7136,7 +7136,7 @@
             "stars": 779,
             "is_archived": false,
             "last_update": "2024-01-17T04:35:26Z",
-            "enriched_at": "2026-11-29T05:23:10.199004681Z"
+            "enriched_at": "2026-11-30T05:56:25.94030198Z"
           }
         },
         {
@@ -7147,7 +7147,7 @@
             "stars": 18,
             "is_archived": false,
             "last_update": "2022-02-03T09:00:01Z",
-            "enriched_at": "2026-11-29T05:23:10.199005141Z"
+            "enriched_at": "2026-11-30T05:56:25.940302711Z"
           }
         },
         {
@@ -7158,7 +7158,7 @@
             "stars": 142,
             "is_archived": false,
             "last_update": "2026-10-23T19:09:19Z",
-            "enriched_at": "2026-11-29T05:23:10.199005973Z"
+            "enriched_at": "2026-11-30T05:56:25.940303292Z"
           }
         },
         {
@@ -20184,8 +20184,8 @@
           "repo_metadata": {
             "stars": 25,
             "is_archived": false,
-            "last_update": "2026-11-06T20:02:08Z",
-            "enriched_at": "2026-11-28T16:36:46.384654254Z"
+            "last_update": "2026-11-29T18:33:03Z",
+            "enriched_at": "2026-11-29T22:28:23.802087263Z"
           }
         },
         {
