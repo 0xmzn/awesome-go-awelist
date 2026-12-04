@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "updated_at": "2026-12-03T09:49:20.888482159Z",
+    "updated_at": "2026-12-04T07:03:33.994905432Z",
     "provider_metrics": [
-      {
-        "provider": "GitHub",
-        "attempted": 2698,
-        "successful": 2675,
-        "failed": 21
-      },
       {
         "provider": "GitLab",
         "attempted": 16,
         "successful": 0,
         "failed": 16
+      },
+      {
+        "provider": "GitHub",
+        "attempted": 21,
+        "successful": 0,
+        "failed": 21
       }
     ],
     "failed_links": {
@@ -9376,7 +9376,7 @@
             "stars": 56,
             "is_archived": false,
             "last_update": "2026-10-21T20:04:33Z",
-            "enriched_at": "2026-12-01T09:14:03.339327551Z"
+            "enriched_at": "2026-12-03T09:48:21.278549752Z"
           }
         },
         {
@@ -20185,7 +20185,7 @@
             "stars": 25,
             "is_archived": false,
             "last_update": "2026-11-29T18:33:03Z",
-            "enriched_at": "2026-12-02T07:32:05.467707196Z"
+            "enriched_at": "2026-12-03T09:48:05.633762209Z"
           }
         },
         {
