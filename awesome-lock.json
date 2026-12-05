@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-05T00:36:31.825958197Z",
+    "updated_at": "2026-12-05T10:06:17.954496982Z",
     "provider_metrics": [
       {
         "provider": "GitLab",
@@ -10,8 +10,8 @@
       },
       {
         "provider": "GitHub",
-        "attempted": 1605,
-        "successful": 1583,
+        "attempted": 21,
+        "successful": 0,
         "failed": 21
       }
     ],
@@ -20185,7 +20185,7 @@
             "stars": 25,
             "is_archived": false,
             "last_update": "2026-11-29T18:33:03Z",
-            "enriched_at": "2026-12-03T09:48:05.633762209Z"
+            "enriched_at": "2026-12-05T00:35:38.924490358Z"
           }
         },
         {
